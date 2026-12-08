@@ -1,5 +1,4 @@
 # File-Watcher-Observer-Design-Pattern
-Project Overview
 This project demonstrates the implementation of the Observer Design Pattern in Java to develop a file monitoring system. The application monitors changes within a specified directory and automatically notifies registered observers whenever changes are detected.
 Features
 - Monitors a user-specified directory.
