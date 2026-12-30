@@ -39,3 +39,10 @@ Create, modify or delete a test file to observe notifications. Press Enter to st
 ## Design approach
 
 The Observer pattern separates change detection from the objects handling notifications, making the program easier to extend and maintain.
+
+
+## Demo screenshot
+
+File watcher reporting file creation, size changes and deletion.
+
+![File Watcher Observer Design Pattern demo output](07-File-Watcher-Observer-Design-Pattern%281%29.png)
